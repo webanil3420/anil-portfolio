@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #00d2ff;
+  --color-secondary: #3a7bd5;
+  --color-accent: #00f2fe;
+  
+  /* Dark mode (default) */
+  --bg-main: #050505;
+  --bg-card: rgba(255, 255, 255, 0.05);
+  --bg-navbar: rgba(5, 5, 5, 0.8);
+  --bg-input: rgba(255, 255, 255, 0.05);
+  --text-main: #e2e8f0;
+  --text-muted: #94a3b8;
+  --text-80: rgba(226, 232, 240, 0.8);
+  --text-70: rgba(226, 232, 240, 0.7);
+  --text-60: rgba(226, 232, 240, 0.6);
+  --text-50: rgba(226, 232, 240, 0.5);
+  --text-40: rgba(226, 232, 240, 0.4);
+  --text-30: rgba(226, 232, 240, 0.3);
+  --text-20: rgba(226, 232, 240, 0.2);
+  --text-10: rgba(226, 232, 240, 0.1);
+  --text-5: rgba(226, 232, 240, 0.05);
+  --border-color: rgba(255, 255, 255, 0.1);
+  --border-input: rgba(255, 255, 255, 0.1);
+}
+
+.light {
+  --bg-main: #f8fafc;
+  --bg-card: rgba(255, 255, 255, 0.8);
+  --bg-navbar: rgba(248, 250, 252, 0.8);
+  --bg-input: rgba(0, 0, 0, 0.05);
+  --text-main: #1e293b;
+  --text-muted: #475569;
+  --text-80: rgba(30, 41, 59, 0.8);
+  --text-70: rgba(30, 41, 59, 0.7);
+  --text-60: rgba(30, 41, 59, 0.6);
+  --text-50: rgba(30, 41, 59, 0.5);
+  --text-40: rgba(30, 41, 59, 0.4);
+  --text-30: rgba(30, 41, 59, 0.3);
+  --text-20: rgba(30, 41, 59, 0.2);
+  --text-10: rgba(30, 41, 59, 0.1);
+  --text-5: rgba(30, 41, 59, 0.05);
+  --border-color: rgba(0, 0, 0, 0.1);
+  --border-input: rgba(0, 0, 0, 0.1);
+  color-scheme: light;
+}
+
+@theme {
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+  --color-accent: var(--color-accent);
+  --color-dark: var(--bg-main);
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+  --color-text-80: var(--text-80);
+  --color-text-70: var(--text-70);
+  --color-text-60: var(--text-60);
+  --color-text-50: var(--text-50);
+  --color-text-40: var(--text-40);
+  --color-text-30: var(--text-30);
+  --color-text-20: var(--text-20);
+  --color-text-10: var(--text-10);
+  --color-text-5: var(--text-5);
+  --color-bg-input: var(--bg-input);
+  --color-border-input: var(--border-input);
+  --color-dark-blue: #0a192f;
+  
+  --font-inter: "Inter", sans-serif;
+  --font-orbitron: "Orbitron", sans-serif;
+
+  --animate-blob: blob 7s infinite;
+}
+
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: var(--font-inter);
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.glass {
+  background: var(--bg-navbar);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+}
+
+.glass-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(0, 210, 255, 0.3);
+  box-shadow: 0 0 20px rgba(0, 210, 255, 0.2);
+}
+
+.neon-glow {
+  box-shadow: 0 0 10px rgba(0, 210, 255, 0.5),
+              0 0 20px rgba(0, 210, 255, 0.3);
+}
+
+.neon-text {
+  text-shadow: 0 0 8px rgba(0, 210, 255, 0.6);
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #050505 0%, #0a192f 100%);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #00d2ff, #3a7bd5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00d2ff;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a7bd5;
+}
+
+.swiper-pagination-bullet {
+  background: #00d2ff !important;
+}
+
+.swiper-button-next, .swiper-button-prev {
+  color: #00d2ff !important;
+}
