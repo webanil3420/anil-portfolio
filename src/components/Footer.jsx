@@ -6,12 +6,12 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="py-12 bg-dark-blue/50 border-t border-white/5">
+    <footer className="py-12 bg-dark-blue/50 border-t border-border-color">
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-center gap-8 mb-12">
           <div>
             <h2 className="text-3xl font-bold font-orbitron text-gradient mb-2">AP.</h2>
-            <p className="text-white/40 text-sm italic">Building the future, one line of code at a time.</p>
+            <p className="text-text-40 text-sm italic">Building the future, one line of code at a time.</p>
           </div>
 
           <div className="flex flex-wrap justify-center gap-8">
@@ -37,11 +37,11 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="text-center pt-8 border-t border-white/5">
-          <p className="text-white/30 text-xs tracking-widest mb-4 uppercase">
+        <div className="text-center pt-8 border-t border-border-color">
+          <p className="text-text-30 text-xs tracking-widest mb-4 uppercase">
             &copy; {currentYear} ALL RIGHTS RESERVED | <span className="text-primary">Anil Patidar</span>
           </p>
-          <p className="text-white/20 text-[10px] font-orbitron tracking-widest">
+          <p className="text-text-20 text-[10px] font-orbitron tracking-widest">
             DESIGNED & DEVELOPED BY ANIL PATIDAR
           </p>
         </div>

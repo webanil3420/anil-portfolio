@@ -4,6 +4,7 @@ import { Typewriter } from 'react-simple-typewriter';
 import { portfolioData } from '../data/portfolioData';
 import { FaGithub, FaLinkedin, FaDownload } from 'react-icons/fa';
 import profileImg from '../assets/profile.png';
+import resumePdf from '../assets/Anil_Resume.pdf';
 
 const Hero = () => {
   const { personal } = portfolioData;
@@ -64,9 +65,13 @@ const Hero = () => {
             transition={{ delay: 0.6 }}
             className="flex flex-wrap gap-4"
           >
-            <button className="px-8 py-3 bg-primary text-dark font-bold rounded-lg hover:bg-white transition-all duration-300 flex items-center gap-2 neon-glow hover:scale-105 active:scale-95">
+            <a 
+              href={resumePdf}
+              download="Anil_Resume.pdf"
+              className="px-8 py-3 bg-primary text-dark font-bold rounded-lg hover:bg-white transition-all duration-300 flex items-center gap-2 neon-glow hover:scale-105 active:scale-95 cursor-pointer"
+            >
               <FaDownload /> Download CV
-            </button>
+            </a>
             <div className="flex items-center gap-4">
               <a href={personal.social.github} target="_blank" rel="noopener noreferrer" className="p-3 glass-card rounded-full text-text-main hover:text-primary transition-all duration-300 hover:scale-110">
                 <FaGithub size={24} />

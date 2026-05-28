@@ -24,9 +24,9 @@ const Services = () => {
   const { services } = portfolioData;
 
   return (
-    <section id="services" className="py-24 relative">
+    <section id="services" className="py-16 md:py-24 relative">
       <div className="container mx-auto px-6">
-        <div className="flex flex-col items-center mb-16">
+        <div className="flex flex-col items-center mb-10 md:mb-16">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -63,7 +63,7 @@ const Services = () => {
                 </div>
 
                 <h3 className="text-xl font-bold mb-4 font-orbitron group-hover:text-primary transition-colors">{service.title}</h3>
-                <p className="text-white/50 leading-relaxed text-sm">
+                <p className="text-text-50 leading-relaxed text-sm">
                   {service.description}
                 </p>
 

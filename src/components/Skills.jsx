@@ -6,9 +6,9 @@ const Skills = () => {
   const { skills } = portfolioData;
 
   return (
-    <section id="skills" className="py-24 bg-dark-blue/30 relative">
+    <section id="skills" className="py-16 md:py-24 bg-dark-blue/30 relative">
       <div className="container mx-auto px-6">
-        <div className="flex flex-col items-center mb-16">
+        <div className="flex flex-col items-center mb-10 md:mb-16">
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -36,10 +36,10 @@ const Skills = () => {
               {skills.frontend.map((skill, index) => (
                 <div key={index}>
                   <div className="flex justify-between mb-2">
-                    <span className="font-medium text-white/80">{skill.name}</span>
+                    <span className="font-medium text-text-80">{skill.name}</span>
                     <span className="text-primary">{skill.level}%</span>
                   </div>
-                  <div className="h-2 w-full bg-white/5 rounded-full overflow-hidden">
+                  <div className="h-2 w-full bg-text-5 rounded-full overflow-hidden">
                     <motion.div 
                       initial={{ width: 0 }}
                       whileInView={{ width: `${skill.level}%` }}
@@ -78,7 +78,7 @@ const Skills = () => {
                           stroke="currentColor"
                           strokeWidth="4"
                           fill="transparent"
-                          className="text-white/5"
+                          className="text-text-5"
                         />
                         <motion.circle
                           cx="32"
@@ -99,7 +99,7 @@ const Skills = () => {
                         {skill.level}%
                       </div>
                     </div>
-                    <span className="text-sm font-medium text-white/70">{skill.name}</span>
+                    <span className="text-sm font-medium text-text-70">{skill.name}</span>
                   </motion.div>
                 ))}
               </div>
@@ -109,7 +109,7 @@ const Skills = () => {
               <h3 className="text-xl font-bold mb-4 font-orbitron">Other Technologies</h3>
               <div className="flex flex-wrap gap-2">
                 {skills.others.map((skill, index) => (
-                  <span key={index} className="px-4 py-2 glass-card rounded-lg text-xs font-medium text-white/60 hover:text-primary transition-colors cursor-default">
+                  <span key={index} className="px-4 py-2 glass-card rounded-lg text-xs font-medium text-text-60 hover:text-primary transition-colors cursor-default">
                     {skill}
                   </span>
                 ))}
@@ -118,7 +118,7 @@ const Skills = () => {
               <h3 className="text-xl font-bold mt-8 mb-4 font-orbitron">Extra Experience</h3>
               <div className="flex flex-wrap gap-2">
                 {skills.extra.map((skill, index) => (
-                  <span key={index} className="px-4 py-2 border border-white/5 rounded-lg text-xs font-medium text-white/40 italic">
+                  <span key={index} className="px-4 py-2 border border-border-color rounded-lg text-xs font-medium text-text-40 italic">
                     {skill}
                   </span>
                 ))}

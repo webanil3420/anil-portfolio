@@ -7,9 +7,9 @@ const Education = () => {
   const { education } = portfolioData;
 
   return (
-    <section id="education" className="py-24 relative">
+    <section id="education" className="py-16 md:py-24 relative">
       <div className="container mx-auto px-6">
-        <div className="flex flex-col items-center mb-16">
+        <div className="flex flex-col items-center mb-10 md:mb-16">
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -46,16 +46,16 @@ const Education = () => {
                   <FaGraduationCap className="text-primary" />
                 </div>
 
-                <div className="w-full md:w-5/12 ml-12 md:ml-0 glass-card p-6 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-300">
+                <div className="w-full md:w-5/12 ml-12 md:ml-0 glass-card p-6 rounded-2xl border border-border-color hover:border-primary/30 transition-all duration-300">
                   <span className="inline-block px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold mb-4">
                     {item.year}
                   </span>
                   <h3 className="text-xl font-bold mb-2 font-orbitron">{item.degree}</h3>
-                  <p className="text-white/80 font-medium mb-1">{item.institution}</p>
-                  <p className="text-white/40 text-sm">{item.university}</p>
+                  <p className="text-text-80 font-medium mb-1">{item.institution}</p>
+                  <p className="text-text-40 text-sm">{item.university}</p>
                   <div className="mt-4 flex items-center gap-2">
                     <div className="w-2 h-2 rounded-full bg-green-500"></div>
-                    <span className="text-xs text-white/50">{item.status}</span>
+                    <span className="text-xs text-text-50">{item.status}</span>
                   </div>
                 </div>
               </motion.div>
