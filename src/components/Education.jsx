@@ -46,7 +46,7 @@ const Education = () => {
                   <FaGraduationCap className="text-primary" />
                 </div>
 
-                <div className="w-full md:w-5/12 ml-12 md:ml-0 glass-card p-6 rounded-2xl border border-border-color hover:border-primary/30 transition-all duration-300">
+                <div className="flex-1 ml-12 md:ml-0 md:flex-none md:w-5/12 glass-card p-6 rounded-2xl border border-border-color hover:border-primary/30 transition-all duration-300">
                   <span className="inline-block px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold mb-4">
                     {item.year}
                   </span>

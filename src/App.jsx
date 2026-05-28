@@ -20,7 +20,7 @@ function App() {
   }, []);
 
   return (
-    <div className="bg-dark text-main min-h-screen selection:bg-primary selection:text-dark transition-colors duration-300">
+    <div className="bg-dark text-main min-h-screen overflow-x-hidden selection:bg-primary selection:text-dark transition-colors duration-300">
       <AnimatePresence>
         {loading ? (
           <motion.div
